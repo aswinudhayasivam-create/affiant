@@ -2,7 +2,7 @@
 
 Pre-publication brand-governance checkpoint. Content teams paste drafts; Affiant checks them against an approved brand base (guidelines, sourced facts, terminology), flags conflicts with exact citations, and keeps a human reviewer as the final gate.
 
-Built by Team NorthLight for CodeTitans Round 2. Built with AI assistance (Instinct), disclosed in the submission materials.
+Built by Team NorthLight. Built with AI assistance (Instinct), disclosed in the submission materials.
 
 ## Demo mode
 
